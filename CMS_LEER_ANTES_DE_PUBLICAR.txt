@@ -1,0 +1,26 @@
+IV SIMPOSIO 2027 — PORTAL + CMS
+
+Este paquete contiene el portal estático, Decap CMS y los datos editables recuperados.
+
+Conexión configurada:
+- Repositorio CMS: kubotecedu-star/IV_Simposio_2027_CMS
+- Rama: main
+- Decap Turbo site ID: 7191c811-5cf9-4f0b-ad77-ef75301923dd
+- Panel: /admin/
+
+IMPORTANTE:
+1. El paquete está preparado para sustituir el contenido del repositorio CMS existente.
+2. No cree un repositorio nuevo ni vuelva a instalar Decap Turbo.
+3. El CMS guarda cambios en los archivos JSON de /content mediante GitHub.
+4. Las páginas consultan esos JSON para cargar el campo "contenido_completo"; los ejes y el cronograma también disponen de listas editables.
+5. Antes de reemplazar el repositorio que ya publica el portal principal, compruebe la configuración de Pages y la ruta del sitio. Este ZIP es el repositorio CMS (sitio de administración), no un reemplazo del repositorio público anterior.
+
+Para publicar:
+- Descomprima el ZIP.
+- Abra la carpeta IV_Simposio_2027_GitHub_Pages_publico en VS Code.
+- Copie su contenido al repositorio local IV_Simposio_2027_CMS, conservando .git local.
+- git add .
+- git commit -m "Integrar contenido editable del simposio"
+- git push origin main
+
+Después espere el despliegue de GitHub Pages y abra /admin/.

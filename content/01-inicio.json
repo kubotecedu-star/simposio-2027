@@ -1,6 +1,7 @@
 {
-  "titulo": "IV Simposio de Filosofía de la Tecnología y Ética de la IA 2027",
+  "titulo": "Inicio",
   "presentacion": "",
   "imagen": "",
-  "fecha": "28, 29 y 30 de abril de 2027"
+  "fecha": "28, 29 y 30 de abril de 2027",
+  "contenido_completo": "<div class=\"countdown-container\">\n<div class=\"countdown-label\">28 · 29 · 30 ABRIL DE 2027</div>\n<div class=\"hero-event-title\">\n<span aria-hidden=\"true\" class=\"hero-edition\">IV</span>\n<div class=\"hero-title-copy\">\n<h1>Simposio Filosofía de la Tecnología<br class=\"countdown-title-break\"/> y Ética de la Inteligencia Artificial</h1>\n</div>\n</div>\n<div class=\"countdown-anniversary\">\n<span>En el contexto de los</span>\n<strong>30 años de creación del Programa de Filosofía de la Universidad del Atlántico.</strong>\n</div>\n<h2 class=\"countdown-title\">¡La cuenta regresiva ha comenzado!</h2>\n<div aria-label=\"Tiempo restante para el inicio del Simposio\" class=\"countdown-grid\">\n<div class=\"countdown-card\">\n<span class=\"countdown-number\" id=\"cd-days\">000</span>\n<span class=\"countdown-unit\">DÍAS</span>\n</div>\n<div class=\"countdown-card\">\n<span class=\"countdown-number\" id=\"cd-hours\">00</span>\n<span class=\"countdown-unit\">HORAS</span>\n</div>\n<div class=\"countdown-card\">\n<span class=\"countdown-number\" id=\"cd-minutes\">00</span>\n<span class=\"countdown-unit\">MINUTOS</span>\n</div>\n<div class=\"countdown-card\">\n<span class=\"countdown-number\" id=\"cd-seconds\">00</span>\n<span class=\"countdown-unit\">SEGUNDOS</span>\n</div>\n</div>\n<div aria-label=\"Lugar y año del evento\" class=\"countdown-footer\">\n<span>Barranquilla</span>\n<span aria-hidden=\"true\" class=\"countdown-separator\">|</span>\n<span>Colombia</span>\n<span aria-hidden=\"true\" class=\"countdown-separator\">|</span>\n<span>2027</span>\n</div>\n</div>"
 }

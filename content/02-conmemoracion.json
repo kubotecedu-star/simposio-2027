@@ -1,5 +1,6 @@
 {
   "titulo": "Conmemoración",
   "contenido": "",
-  "imagenes": []
+  "imagenes": [],
+  "contenido_completo": "<div class=\"commemoration-container\">\n<span class=\"commemoration-kicker\">CONMEMORACIÓN · 30 AÑOS</span>\n<h2 id=\"conmemoracion-title\">30 años de creación del Programa de Filosofía de la Universidad del Atlántico</h2>\n<p>Tres décadas de pensamiento, formación, investigación y compromiso con la filosofía.</p>\n</div>"
 }

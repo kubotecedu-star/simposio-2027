@@ -1,0 +1,16 @@
+
+/* Contenido cargado desde Decap CMS: conserva la paleta institucional */
+.cms-rendered-content, .cms-page-content { color: inherit; line-height: 1.75; }
+.cms-rendered-content h1, .cms-rendered-content h2, .cms-rendered-content h3,
+.cms-page-content h1, .cms-page-content h2, .cms-page-content h3 {
+  color: #143163; font-family: inherit; line-height: 1.25; margin: 1.25em 0 .55em;
+}
+.cms-rendered-content p, .cms-page-content p { margin: 0 0 1em; }
+.cms-rendered-content ul, .cms-page-content ul { padding-left: 1.4rem; margin: .5rem 0 1.2rem; }
+.cms-rendered-content li, .cms-page-content li { margin: .35rem 0; }
+.cms-rendered-content .ejes-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:1rem; margin-top:1.5rem; }
+.cms-rendered-content .eje-card { display:block; width:100%; text-align:left; border:1px solid rgba(20,49,99,.18); border-radius:14px; padding:1.25rem; background:#fff; color:inherit; }
+.cms-rendered-content .eje-numero { color:#a67c32; font-weight:700; display:block; margin-bottom:.5rem; }
+
+.cms-hitos { display:grid; gap:.8rem; margin-top:1rem; }
+.cms-hito { padding:1rem 1.2rem; border:1px solid rgba(20,49,99,.16); border-radius:12px; background:#fff; }

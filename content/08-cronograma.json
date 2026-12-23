@@ -1,4 +1,30 @@
 {
   "titulo": "Cronograma",
-  "hitos": []
+  "hitos": [
+    {
+      "detalle": "01 · Convocatoria · 30 de noviembre de 2026"
+    },
+    {
+      "detalle": "02 · Recepción · 18 de enero de 2027"
+    },
+    {
+      "detalle": "03 · Recepción · 18 de febrero de 2027"
+    },
+    {
+      "detalle": "04 · Verificación · 19 al 23 de febrero de 2027"
+    },
+    {
+      "detalle": "05 · Evaluación · 24 al 26 de febrero de 2027"
+    },
+    {
+      "detalle": "06 · Resultados · 18 de marzo de 2027"
+    },
+    {
+      "detalle": "07 · Organización · 1 de abril de 2027"
+    },
+    {
+      "detalle": "08 · Encuentro académico · 28 al 30 de abril de 2027"
+    }
+  ],
+  "contenido_completo": "<div class=\"cron-container\">\n<header class=\"cron-heading\">\n<span class=\"cron-kicker\">IV Simposio · 2027</span>\n<h2 id=\"cronograma-title\">Cronograma</h2>\n<p>Conoce las fechas de las etapas que orientan el proceso de convocatoria, evaluación de propuestas y realización del encuentro académico.</p>\n</header>\n<div class=\"cron-subheading\">\n<h3>Cronograma general</h3>\n<span>Proceso académico y organizativo</span>\n</div>\n<div class=\"cron-grid\">\n<article aria-haspopup=\"dialog\" aria-label=\"Consultar detalle de esta etapa\" class=\"cron-card\" role=\"button\" tabindex=\"0\">\n<span class=\"cron-number\">01</span>\n<div class=\"cron-card-content\">\n<span class=\"cron-card-label\">Convocatoria</span>\n<h4>Apertura de la convocatoria</h4>\n<span class=\"cron-date\"><svg fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\"><rect height=\"16\" rx=\"2\" width=\"18\" x=\"3\" y=\"5\"></rect><path d=\"M16 3v4M8 3v4M3 10h18\"></path></svg>30 de noviembre de 2026</span>\n</div>\n</article>\n<article aria-haspopup=\"dialog\" aria-label=\"Consultar detalle de esta etapa\" class=\"cron-card\" role=\"button\" tabindex=\"0\">\n<span class=\"cron-number\">02</span>\n<div class=\"cron-card-content\">\n<span class=\"cron-card-label\">Recepción</span>\n<h4>Inicio de recepción de propuestas</h4>\n<span class=\"cron-date\"><svg fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\"><rect height=\"16\" rx=\"2\" width=\"18\" x=\"3\" y=\"5\"></rect><path d=\"M16 3v4M8 3v4M3 10h18\"></path></svg>18 de enero de 2027</span>\n</div>\n</article>\n<article aria-haspopup=\"dialog\" aria-label=\"Consultar detalle de esta etapa\" class=\"cron-card\" role=\"button\" tabindex=\"0\">\n<span class=\"cron-number\">03</span>\n<div class=\"cron-card-content\">\n<span class=\"cron-card-label\">Recepción</span>\n<h4>Cierre de recepción de propuestas</h4>\n<span class=\"cron-date\"><svg fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\"><rect height=\"16\" rx=\"2\" width=\"18\" x=\"3\" y=\"5\"></rect><path d=\"M16 3v4M8 3v4M3 10h18\"></path></svg>18 de febrero de 2027</span>\n</div>\n</article>\n<article aria-haspopup=\"dialog\" aria-label=\"Consultar detalle de esta etapa\" class=\"cron-card\" role=\"button\" tabindex=\"0\">\n<span class=\"cron-number\">04</span>\n<div class=\"cron-card-content\">\n<span class=\"cron-card-label\">Verificación</span>\n<h4>Verificación de requisitos formales</h4>\n<span class=\"cron-date\"><svg fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\"><rect height=\"16\" rx=\"2\" width=\"18\" x=\"3\" y=\"5\"></rect><path d=\"M16 3v4M8 3v4M3 10h18\"></path></svg>19 al 23 de febrero de 2027</span>\n</div>\n</article>\n<article aria-haspopup=\"dialog\" aria-label=\"Consultar detalle de esta etapa\" class=\"cron-card\" role=\"button\" tabindex=\"0\">\n<span class=\"cron-number\">05</span>\n<div class=\"cron-card-content\">\n<span class=\"cron-card-label\">Evaluación</span>\n<h4>Asignación de propuestas a los dos evaluadores</h4>\n<span class=\"cron-date\"><svg fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\"><rect height=\"16\" rx=\"2\" width=\"18\" x=\"3\" y=\"5\"></rect><path d=\"M16 3v4M8 3v4M3 10h18\"></path></svg>24 al 26 de febrero de 2027</span>\n</div>\n</article>\n<article aria-haspopup=\"dialog\" aria-label=\"Consultar detalle de esta etapa\" class=\"cron-card\" role=\"button\" tabindex=\"0\">\n<span class=\"cron-number\">06</span>\n<div class=\"cron-card-content\">\n<span class=\"cron-card-label\">Resultados</span>\n<h4>Comunicación de resultados definitivos y envío de cartas de aceptación</h4>\n<span class=\"cron-date\"><svg fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\"><rect height=\"16\" rx=\"2\" width=\"18\" x=\"3\" y=\"5\"></rect><path d=\"M16 3v4M8 3v4M3 10h18\"></path></svg>18 de marzo de 2027</span>\n</div>\n</article>\n<article aria-haspopup=\"dialog\" aria-label=\"Consultar detalle de esta etapa\" class=\"cron-card\" role=\"button\" tabindex=\"0\">\n<span class=\"cron-number\">07</span>\n<div class=\"cron-card-content\">\n<span class=\"cron-card-label\">Organización</span>\n<h4>Organización y publicación del cronograma del IV Simposio</h4>\n<span class=\"cron-date\"><svg fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\"><rect height=\"16\" rx=\"2\" width=\"18\" x=\"3\" y=\"5\"></rect><path d=\"M16 3v4M8 3v4M3 10h18\"></path></svg>1 de abril de 2027</span>\n</div>\n</article>\n<article aria-haspopup=\"dialog\" aria-label=\"Consultar detalle de esta etapa\" class=\"cron-card cron-card-featured\" role=\"button\" tabindex=\"0\">\n<span class=\"cron-number\">08</span>\n<div class=\"cron-card-content\">\n<span class=\"cron-card-label\">Encuentro académico</span>\n<h4>Realización del IV Simposio</h4>\n<span class=\"cron-date\"><svg fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\"><rect height=\"16\" rx=\"2\" width=\"18\" x=\"3\" y=\"5\"></rect><path d=\"M16 3v4M8 3v4M3 10h18\"></path></svg>28 al 30 de abril de 2027</span>\n</div>\n</article>\n</div>\n</div>"
 }
