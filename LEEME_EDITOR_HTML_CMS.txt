@@ -1,0 +1,9 @@
+IV SIMPOSIO 2027 — EDITOR HTML DEL CMS
+
+Este paquete conserva los archivos del portal de la base segura. El único archivo de configuración sustituido es admin/config.yml.
+
+Incluye un campo EDITOR HTML (widget code) en las 13 secciones del CMS. El backend está configurado para kubotecedu-star/IV_Simposio_2027_CMS, rama main, con el site ID de Decap Turbo ya configurado.
+
+IMPORTANTE: este paquete habilita guardar el código HTML en los archivos JSON del CMS. Por sí solo NO hace que el portal público reemplace su contenido visible con ese HTML: esa conexión requiere una integración en las páginas públicas. No se han modificado las páginas públicas en este paquete, para respetar la instrucción de no tocar el portal ni el cronómetro.
+
+Instalación: extrae el contenido de la carpeta IV_Simposio_2027_GitHub_Pages_publico y copia únicamente admin/config.yml a la carpeta admin del repositorio CMS que ya tienes conectado. No reemplaces las páginas públicas. Después guarda, git add admin/config.yml, commit y push.

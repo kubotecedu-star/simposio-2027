@@ -1,0 +1,28 @@
+# Administrador de contenidos — IV Simposio 2027
+
+## Acceso local
+1. Descomprime la carpeta del proyecto.
+2. Abre la carpeta `IV_Simposio_2027_GitHub_Pages_publico` en Visual Studio Code.
+3. Abre `admin/index.html` en el navegador (o usa Live Server desde VS Code).
+4. Introduce un token fine-grained de GitHub con permiso **Contents: Read and write** para el repositorio `kubotecedu-star/IV_Simposio_2027_GitHub_Pages_publico`.
+5. Pulsa **Conectar y cargar sección**, elige una de las trece secciones y edita los campos.
+6. Pulsa **Guardar y publicar cambios**. Se crea un commit en la rama `main`; GitHub Pages publica cuando finaliza su despliegue.
+
+## Token de GitHub
+Crea un fine-grained personal access token desde GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens.
+- Repository access: Only select repositories → `IV_Simposio_2027_GitHub_Pages_publico`
+- Repository permissions: Contents → Read and write
+- No habilites permisos adicionales.
+- El token se escribe en el panel y se mantiene solo en la memoria de esa pestaña. No está guardado en los archivos del proyecto. Al cerrar/recargar la pestaña tendrás que introducirlo otra vez.
+- No compartas el token ni lo pegues en capturas o mensajes.
+
+## Qué permite editar
+- Textos simples (títulos, párrafos, elementos de lista y etiquetas).
+- Enlaces (texto y URL).
+- Imágenes (texto alternativo y ruta/URL).
+- Agregar un bloque nuevo con título y párrafo al final del contenido principal de una sección.
+
+El editor conserva la estructura y estilos existentes. Los componentes complejos, menús, formularios, scripts, estilos y diseño visual deben modificarse en VS Code. Antes de publicar, revisa los cambios de cada sección.
+
+## Importante
+Este panel publica cambios directamente en los archivos HTML del repositorio mediante la API oficial de GitHub. Necesita conexión a internet y un token válido. No incluye un servidor propio ni almacena credenciales. Protege el token y revócalo desde GitHub si crees que se expuso.

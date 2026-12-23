@@ -1,0 +1,22 @@
+PUBLICAR EL IV SIMPOSIO 2027 EN GITHUB PAGES
+
+1. Entra en https://github.com e inicia sesión.
+2. Pulsa New repository.
+3. Nombre sugerido: iv-simposio-2027
+4. Selecciona Public si utilizas GitHub Free para publicar con Pages.
+5. Crea el repositorio.
+6. Sube TODO el contenido de esta carpeta a la raíz del repositorio:
+   index.html, .nojekyll, README.md, las 13 carpetas numeradas y assets.
+   No subas la carpeta contenedora completa como una carpeta adicional.
+7. Abre Settings > Pages.
+8. En Build and deployment, elige Deploy from a branch.
+9. En Branch, selecciona main y /(root). Pulsa Save.
+10. Espera a que GitHub termine la publicación. En Settings > Pages aparecerá Visit site y la URL pública.
+
+IMPORTANTE:
+- El sitio será público para cualquier persona que tenga el enlace.
+- No subas contraseñas, tokens, datos personales privados ni claves.
+- No subas la carpeta admin del panel local: no tiene autenticación real y no sirve para escribir en GitHub Pages.
+- Para actualizar el sitio, sube los archivos modificados al mismo repositorio y confirma el cambio (Commit changes).
+
+Página de inicio: el index.html de la raíz redirige automáticamente a 01-inicio/index.html.

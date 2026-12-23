@@ -1,0 +1,402 @@
+backend:
+  name: turbo-github
+  repo: kubotecedu-star/IV_Simposio_2027_CMS
+  branch: main
+  turbo_site_id: 7191c811-5cf9-4f0b-ad77-ef75301923dd
+media_folder: assets/uploads
+public_folder: /assets/uploads
+locale: es
+collections:
+- name: contenidos
+  label: Contenidos del Simposio
+  files:
+  - name: inicio
+    label: 01 · Inicio
+    file: content/01-inicio.json
+    format: json
+    fields:
+    - label: Título principal
+      name: titulo
+      widget: string
+    - label: Texto de presentación
+      name: presentacion
+      widget: text
+      required: false
+    - label: Imagen principal
+      name: imagen
+      widget: image
+      required: false
+    - label: Fecha del evento
+      name: fecha
+      widget: string
+    - label: EDITOR HTML · Código completo de esta sección
+      name: contenido_completo
+      widget: code
+      required: false
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true
+  - name: conmemoracion
+    label: 02 · Conmemoración
+    file: content/02-conmemoracion.json
+    format: json
+    fields:
+    - label: Título
+      name: titulo
+      widget: string
+    - label: Contenido
+      name: contenido
+      widget: markdown
+      required: false
+    - label: Imágenes
+      name: imagenes
+      widget: list
+      field:
+        label: Imagen
+        name: imagen
+        widget: image
+      required: false
+    - label: EDITOR HTML · Código completo de esta sección
+      name: contenido_completo
+      widget: code
+      required: false
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true
+  - name: simposio
+    label: 03 · El Simposio
+    file: content/03-el-simposio.json
+    format: json
+    fields:
+    - label: Título
+      name: titulo
+      widget: string
+    - label: Descripción
+      name: descripcion
+      widget: markdown
+      required: false
+    - label: Datos destacados
+      name: datos
+      widget: list
+      fields:
+      - label: Etiqueta
+        name: etiqueta
+        widget: string
+      - label: Valor
+        name: valor
+        widget: string
+      required: false
+    - label: EDITOR HTML · Código completo de esta sección
+      name: contenido_completo
+      widget: code
+      required: false
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true
+  - name: ejes
+    label: 04 · Ejes temáticos
+    file: content/04-ejes-tematicos.json
+    format: json
+    fields:
+    - label: Título
+      name: titulo
+      widget: string
+    - label: Ejes
+      name: ejes
+      widget: list
+      fields:
+      - label: Título
+        name: titulo
+        widget: string
+      - label: Descripción
+        name: descripcion
+        widget: text
+        required: false
+    - label: EDITOR HTML · Código completo de esta sección
+      name: contenido_completo
+      widget: code
+      required: false
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true
+  - name: programacion
+    label: 05 · Programación
+    file: content/05-programacion.json
+    format: json
+    fields:
+    - label: Título
+      name: titulo
+      widget: string
+    - label: Actividades
+      name: actividades
+      widget: list
+      fields:
+      - label: Fecha
+        name: fecha
+        widget: datetime
+      - label: Hora
+        name: hora
+        widget: string
+      - label: Actividad
+        name: actividad
+        widget: string
+      - label: Lugar
+        name: lugar
+        widget: string
+      - label: Descripción
+        name: descripcion
+        widget: text
+        required: false
+    - label: EDITOR HTML · Código completo de esta sección
+      name: contenido_completo
+      widget: code
+      required: false
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true
+  - name: convocatoria
+    label: 06 · Convocatoria
+    file: content/06-convocatoria.json
+    format: json
+    fields:
+    - label: Título
+      name: titulo
+      widget: string
+    - label: Texto
+      name: texto
+      widget: markdown
+      required: false
+    - label: Enlace de envío
+      name: enlace
+      widget: string
+      required: false
+    - label: Documentos
+      name: documentos
+      widget: list
+      fields:
+      - label: Nombre
+        name: nombre
+        widget: string
+      - label: Archivo
+        name: archivo
+        widget: file
+      required: false
+    - label: EDITOR HTML · Código completo de esta sección
+      name: contenido_completo
+      widget: code
+      required: false
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true
+  - name: inscripcion
+    label: 07 · Inscripción
+    file: content/07-inscripcion.json
+    format: json
+    fields:
+    - label: Título
+      name: titulo
+      widget: string
+    - label: Instrucciones
+      name: instrucciones
+      widget: markdown
+    - label: Enlace de inscripción
+      name: enlace
+      widget: string
+      required: false
+    - label: Categorías
+      name: categorias
+      widget: list
+      field:
+        label: Categoría
+        name: categoria
+        widget: string
+      required: false
+    - label: EDITOR HTML · Código completo de esta sección
+      name: contenido_completo
+      widget: code
+      required: false
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true
+  - name: cronograma
+    label: 08 · Cronograma
+    file: content/08-cronograma.json
+    format: json
+    fields:
+    - label: Título
+      name: titulo
+      widget: string
+    - label: Hitos
+      name: hitos
+      widget: list
+      fields:
+      - label: Detalle del hito
+        name: detalle
+        widget: text
+    - label: EDITOR HTML · Código completo de esta sección
+      name: contenido_completo
+      widget: code
+      required: false
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true
+  - name: organizacion
+    label: 09 · Organización
+    file: content/09-organizacion.json
+    format: json
+    fields:
+    - label: Título
+      name: titulo
+      widget: string
+    - label: Comités y responsables
+      name: comites
+      widget: list
+      fields:
+      - label: Comité
+        name: comite
+        widget: string
+      - label: Integrantes
+        name: integrantes
+        widget: text
+    - label: EDITOR HTML · Código completo de esta sección
+      name: contenido_completo
+      widget: code
+      required: false
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true
+  - name: ponentes
+    label: 10 · Ponentes y conferencistas
+    file: content/10-ponentes-conferencistas.json
+    format: json
+    fields:
+    - label: Título
+      name: titulo
+      widget: string
+    - label: Personas
+      name: personas
+      widget: list
+      fields:
+      - label: Nombre
+        name: nombre
+        widget: string
+      - label: Cargo y afiliación
+        name: afiliacion
+        widget: string
+      - label: Reseña
+        name: resena
+        widget: text
+      - label: Fotografía
+        name: foto
+        widget: image
+        required: false
+    - label: EDITOR HTML · Código completo de esta sección
+      name: contenido_completo
+      widget: code
+      required: false
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true
+  - name: turismo
+    label: 11 · Guía turística
+    file: content/11-guia-turistica.json
+    format: json
+    fields:
+    - label: Título
+      name: titulo
+      widget: string
+    - label: Lugares
+      name: lugares
+      widget: list
+      fields:
+      - label: Nombre
+        name: nombre
+        widget: string
+      - label: Descripción
+        name: descripcion
+        widget: text
+        required: false
+      - label: Imagen
+        name: imagen
+        widget: image
+        required: false
+      - label: Enlace
+        name: enlace
+        widget: string
+        required: false
+    - label: EDITOR HTML · Código completo de esta sección
+      name: contenido_completo
+      widget: code
+      required: false
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true
+  - name: transporte
+    label: 12 · Rutas de transporte
+    file: content/12-rutas-transporte.json
+    format: json
+    fields:
+    - label: Título
+      name: titulo
+      widget: string
+    - label: Rutas
+      name: rutas
+      widget: list
+      fields:
+      - label: Origen
+        name: origen
+        widget: string
+      - label: Destino
+        name: destino
+        widget: string
+      - label: Indicaciones
+        name: indicaciones
+        widget: text
+      - label: Enlace de mapa
+        name: mapa
+        widget: string
+        required: false
+    - label: EDITOR HTML · Código completo de esta sección
+      name: contenido_completo
+      widget: code
+      required: false
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true
+  - name: contacto
+    label: 13 · Contacto
+    file: content/13-contacto.json
+    format: json
+    fields:
+    - label: Título
+      name: titulo
+      widget: string
+    - label: Correo
+      name: correo
+      widget: string
+    - label: Teléfono
+      name: telefono
+      widget: string
+      required: false
+    - label: Dirección
+      name: direccion
+      widget: text
+      required: false
+    - label: Redes y enlaces
+      name: enlaces
+      widget: list
+      fields:
+      - label: Nombre
+        name: nombre
+        widget: string
+      - label: URL
+        name: url
+        widget: string
+      required: false
+    - label: EDITOR HTML · Código completo de esta sección
+      name: contenido_completo
+      widget: code
+      required: false
+      hint: Pega o modifica aquí el HTML de la sección. Guarda y pulsa Publicar para enviar los cambios a GitHub Pages.
+      default_language: html
+      output_code_only: true

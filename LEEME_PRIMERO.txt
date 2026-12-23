@@ -1,0 +1,15 @@
+IV SIMPOSIO 2027 — PORTAL Y BASE DEL CMS
+
+El portal público original se conserva.
+
+El panel anterior que solicitaba un token personal de GitHub fue retirado por seguridad.
+Se añadió Decap CMS + Decap Turbo como base de autenticación y edición.
+
+ANTES DE ACTIVAR:
+1. Lee CONFIGURAR_CMS.md.
+2. Registra el sitio en Decap Turbo.
+3. Sustituye el marcador site_id en admin/config.yml.
+4. Publica los cambios en GitHub Pages.
+
+ADVERTENCIA HONESTA:
+La autenticación externa y la integración de los JSON con las 13 plantillas públicas todavía requieren esos pasos. Los formularios estructurados no deben considerarse un CMS de producción ya operativo hasta completar la integración frontend.
