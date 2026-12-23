@@ -1,8 +1,8 @@
 backend:
   name: turbo-github
-  repo: kubotecedu-star/IV_Simposio_2027_CMS
+  repo: kubotecedu-star/simposio-2027
   branch: main
-  turbo_site_id: 7191c811-5cf9-4f0b-ad77-ef75301923dd
+  turbo_site_id: 3b777bdb-8558-4690-b689-c4b82e3d29bc
 media_folder: assets/uploads
 public_folder: /assets/uploads
 locale: es
